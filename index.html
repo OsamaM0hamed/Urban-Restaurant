@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Urban Restaurant — Reserve Now</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Urban Restaurant — modern single-screen landing page to turn visitors into diners.">
+</head>
+<body>
+  <!-- Accessible skip link -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.svg" alt="Urban Restaurant logo" class="logo">
+        <span class="brand-name">Urban Restaurant</span>
+      </div>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#info">Info</a></li>
+        </ul>
+      </nav>
+      <button class="reserve-cta" id="reserveTop" aria-haspopup="dialog">Reserve</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="hero" aria-label="Featured dish">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>Bold flavors. Urban vibes.</h1>
+          <p class="tagline">Experience modern dining—signature dishes crafted for the city that never slows down.</p>
+          <p class="hero-meta">Open Tue–Sun • Dinner service from 6pm</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="reserveNow">Reserve Now</button>
+            <a href="#gallery" class="btn btn-ghost">View Menu</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <img src="images/edward-howell-vvUy1hWVYEA-unsplash.jpg" alt="" width="800" height="600">
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery" aria-label="Gallery">
+      <div class="container">
+        <h2 class="section-title">Our dishes</h2>
+        <p class="section-sub">High-quality photography — tap to enlarge.</p>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button class="gallery-item" data-src="images/dish1.svg" aria-label="Open image 1">
+            <img src="images/cooking-2132874_1280.jpg" alt="Dish 1">
+          </button>
+          <button class="gallery-item" data-src="images/dish2.svg" aria-label="Open image 2">
+            <img src="images/pancakes-2291908_640.jpg" alt="Dish 2">
+          </button>
+          <button class="gallery-item" data-src="images/dish3.svg" aria-label="Open image 3">
+            <img src="images/3.jpg" alt="Dish 3">
+          </button>
+          <button class="gallery-item" data-src="images/dish4.svg" aria-label="Open image 4">
+            <img src="images/4.jpg" alt="Dish 4">
+          </button>
+          <button class="gallery-item" data-src="images/dish5.svg" aria-label="Open image 5">
+            <img src="images/5.jpg" alt="Dish 5">
+          </button>
+          <button class="gallery-item" data-src="images/dish6.svg" aria-label="Open image 6">
+            <img src="images/6.jpg" alt="Dish 6">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">&times;</button>
+      <img id="lightboxImg" src="" alt="">
+      <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+      <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <!-- REVIEWS -->
+    <section class="section reviews" id="reviews" aria-label="Customer reviews">
+      <div class="container">
+        <h2 class="section-title">What diners are saying</h2>
+        <div class="reviews-carousel" id="reviewsCarousel" aria-live="polite">
+          <!-- slides injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- INFO -->
+    <section class="section info" id="info" aria-label="Contact and hours">
+      <div class="container info-grid">
+        <div>
+          <h3>Visit us</h3>
+          <p>123 City Street, Downtown • Open Tue–Sun</p>
+          <p><strong>Hours:</strong> Tue–Sat 18:00–23:00 • Sun 17:00–22:00</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Phone: <a href="tel:+201234567890">+20 123 456 7890</a></p>
+          <p>Email: <a href="mailto:reservations@urban.example">reservations@urban.example</a></p>
+        </div>
+        <div>
+          <h3>Follow</h3>
+          <p class="social">
+            <a href="#" aria-label="Instagram">Instagram</a> •
+            <a href="#" aria-label="Facebook">Facebook</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Reserve CTA (visible on scroll) -->
+  <button class="reserve-cta-sticky" id="reserveSticky" aria-haspopup="dialog">Reserve Now</button>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>Urban Restaurant © 2025 — Built with care. <span class="muted">Fast, accessible, and optimized for conversions.</span></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
